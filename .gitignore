@@ -1,0 +1,20 @@
+# Compilación
+target/
+release/
+installer/
+build-deb/
+
+# SEGURIDAD: nunca subir keystores ni contraseñas
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*password*
+*.secret
+
+# IDE
+.idea/
+*.iml
+.vscode/

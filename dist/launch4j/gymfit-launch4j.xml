@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Configuración de Launch4j para GymFit Manager.
+     Las rutas son relativas a ESTE archivo. Abrir con: Launch4j > File > Open. -->
+<launch4jConfig>
+  <dontWrapJar>true</dontWrapJar>             <!-- el JAR va junto al .exe (no embebido) -->
+  <headerType>gui</headerType>                <!-- GUI: sin ventana de consola -->
+  <jar>GymFitManager.jar</jar>                <!-- JAR que lanza el .exe (ruta relativa al .exe) -->
+  <outfile>..\..\release\GymFitManager.exe</outfile>   <!-- carpeta de salida: release\ -->
+  <errTitle>GymFit Manager</errTitle>
+  <cmdLine></cmdLine>
+  <chdir>.</chdir>
+  <priority>normal</priority>
+  <downloadUrl>https://adoptium.net/temurin/releases/?version=17</downloadUrl>
+  <supportUrl></supportUrl>
+  <stayAlive>false</stayAlive>
+  <restartOnCrash>false</restartOnCrash>
+  <manifest></manifest>
+  <icon>..\..\assets\gymfit.ico</icon>        <!-- icono del .exe -->
+  <jre>
+    <path></path>
+    <bundledJre64Bit>false</bundledJre64Bit>
+    <bundledJreAsFallback>false</bundledJreAsFallback>
+    <minVersion>17.0.0</minVersion>           <!-- versión mínima de JRE -->
+    <maxVersion></maxVersion>
+    <jdkPreference>preferJre</jdkPreference>
+    <runtimeBits>64</runtimeBits>
+    <opt>-Dfile.encoding=UTF-8</opt>
+  </jre>
+  <versionInfo>
+    <fileVersion>1.0.0.0</fileVersion>
+    <txtFileVersion>1.0.0.0</txtFileVersion>
+    <fileDescription>GymFit Manager - gestión de socios</fileDescription>
+    <copyright>2026 Pedro Eduardo De La Puente Rodriguez</copyright>
+    <productVersion>1.0.0.0</productVersion>
+    <txtProductVersion>1.0.0.0</txtProductVersion>
+    <productName>GymFit Manager</productName>
+    <companyName>GymFit</companyName>
+    <internalName>GymFitManager</internalName>
+    <originalFilename>GymFitManager.exe</originalFilename>
+    <trademarks></trademarks>
+    <language>ENGLISH_US</language>
+  </versionInfo>
+</launch4jConfig>

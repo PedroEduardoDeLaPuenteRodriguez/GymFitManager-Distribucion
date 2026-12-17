@@ -1,0 +1,18 @@
+﻿LICENCIA DE USO DE GYMFIT MANAGER
+
+Copyright (c) 2026 Pedro Eduardo De La Puente Rodriguez
+
+Se concede permiso, de forma gratuita, a cualquier persona que obtenga una copia
+de este software (GymFit Manager) para usarlo, copiarlo y distribuirlo con fines
+educativos y de evaluación, sujeto a las siguientes condiciones:
+
+1. El aviso de copyright anterior y esta licencia deben incluirse en todas las
+   copias del software.
+2. El software se proporciona "tal cual", sin garantía de ningún tipo, expresa o
+   implícita, incluyendo pero no limitándose a garantías de comercialización,
+   idoneidad para un propósito particular y no infracción.
+3. En ningún caso el autor será responsable de reclamaciones, daños u otras
+   responsabilidades derivadas del uso del software.
+
+GymFit Manager es un prototipo desarrollado como actividad académica.
+Incluye las librerías OpenJFX (licencia GPL v2 con Classpath Exception).
